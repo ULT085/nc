@@ -1,5 +1,5 @@
 {
-  "last_head": "a589cd915419afd1eb7e745e17475ccef8b84206",
+  "last_head": "d4711098c506a328da46319bd2072c341a41f4ec",
   "backlog": [],
   "episodes": [
     {
@@ -42,6 +42,12 @@
       "problems": [
         "combination-target-sum",
         "combination-target-sum-ii"
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "problems": [
+        "search-for-word"
       ]
     }
   ]

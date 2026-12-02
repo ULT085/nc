@@ -1,5 +1,5 @@
 {
-  "last_head": "d4711098c506a328da46319bd2072c341a41f4ec",
+  "last_head": "595d4b78b89d96d16bb4574ebe621f3aabea9d4a",
   "backlog": [],
   "episodes": [
     {
@@ -48,6 +48,12 @@
       "date": "2026-11-30",
       "problems": [
         "search-for-word"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "problems": [
+        "permutations"
       ]
     }
   ]

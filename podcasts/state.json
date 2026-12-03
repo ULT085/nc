@@ -1,5 +1,5 @@
 {
-  "last_head": "595d4b78b89d96d16bb4574ebe621f3aabea9d4a",
+  "last_head": "c8ff78a90507eb2fb0b7d4f98751f17b25aa5306",
   "backlog": [],
   "episodes": [
     {
@@ -54,6 +54,12 @@
       "date": "2026-12-02",
       "problems": [
         "permutations"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "problems": [
+        "subsets-ii"
       ]
     }
   ]

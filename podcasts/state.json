@@ -1,5 +1,5 @@
 {
-  "last_head": "cdc09f983a12459f6679258203b3b1875254faee",
+  "last_head": "a874b4311376a94c1437fb2ed97a2a6f3c40023d",
   "backlog": [],
   "episodes": [
     {
@@ -66,6 +66,13 @@
       "date": "2026-12-04",
       "problems": [
         "generate-parentheses"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "problems": [
+        "palindrome-partitioning",
+        "combinations-of-a-phone-number"
       ]
     }
   ]

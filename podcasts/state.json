@@ -1,5 +1,5 @@
 {
-  "last_head": "a874b4311376a94c1437fb2ed97a2a6f3c40023d",
+  "last_head": "c6cad694534a0dfb47a1f619072718482eb7a468",
   "backlog": [],
   "episodes": [
     {
@@ -73,6 +73,12 @@
       "problems": [
         "palindrome-partitioning",
         "combinations-of-a-phone-number"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "problems": [
+        "n-queens"
       ]
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "last_head": "c6cad694534a0dfb47a1f619072718482eb7a468",
+  "last_head": "a9e142292dfa252afae7d623f54b2ceb5c58e159",
   "backlog": [],
   "episodes": [
     {
@@ -79,6 +79,12 @@
       "date": "2026-12-08",
       "problems": [
         "n-queens"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "problems": [
+        "binary-tree-diameter"
       ]
     }
   ]

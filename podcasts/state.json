@@ -1,5 +1,5 @@
 {
-  "last_head": "a9e142292dfa252afae7d623f54b2ceb5c58e159",
+  "last_head": "d9fead60aa8510c59b5fe895a445cdf6e9b42349",
   "backlog": [],
   "episodes": [
     {
@@ -85,6 +85,13 @@
       "date": "2026-12-09",
       "problems": [
         "binary-tree-diameter"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "problems": [
+        "balanced-binary-tree",
+        "level-order-traversal-of-binary-tree"
       ]
     }
   ]

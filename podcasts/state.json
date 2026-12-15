@@ -1,5 +1,5 @@
 {
-  "last_head": "660fc67ea022ba5cb5fd3b39fbcd53810adffe30",
+  "last_head": "2d94d72521b6fdba4bb66921b4a1c07bc38404a9",
   "backlog": [],
   "episodes": [
     {
@@ -104,6 +104,12 @@
       "date": "2026-12-14",
       "problems": [
         "count-good-nodes-in-binary-tree"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "problems": [
+        "non-cyclical-number"
       ]
     }
   ]

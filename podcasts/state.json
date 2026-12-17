@@ -1,5 +1,5 @@
 {
-  "last_head": "2d94d72521b6fdba4bb66921b4a1c07bc38404a9",
+  "last_head": "7fe43aadaa8223352029bfb4b0a2589c6b595d9f",
   "backlog": [],
   "episodes": [
     {
@@ -110,6 +110,12 @@
       "date": "2026-12-15",
       "problems": [
         "non-cyclical-number"
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "problems": [
+        "single-number"
       ]
     }
   ]

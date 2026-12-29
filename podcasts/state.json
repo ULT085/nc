@@ -1,5 +1,5 @@
 {
-  "last_head": "a949b8f6b43874f594febadbc742a26de6f4ede9",
+  "last_head": "e7c1114541435e5e7537531d45ca5a34bf6cbedb",
   "backlog": [],
   "episodes": [
     {
@@ -122,6 +122,12 @@
       "date": "2026-12-20",
       "problems": [
         "reverse-bits"
+      ]
+    },
+    {
+      "date": "2026-12-29",
+      "problems": [
+        "valid-binary-search-tree"
       ]
     }
   ]

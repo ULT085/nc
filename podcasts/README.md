@@ -4,6 +4,7 @@
 
 ## 集數
 
+- **2026-12-31** — Kth Smallest Integer in BST · [🎧 mp3](2026-12-31/episode.mp3) · [講稿](2026-12-31/script.md)
 - **2026-12-29** — Valid Binary Search Tree · [🎧 mp3](2026-12-29/episode.mp3) · [講稿](2026-12-29/script.md)
 - **2026-12-20** — 反轉位元 · [🎧 mp3](2026-12-20/episode.mp3) · [講稿](2026-12-20/script.md)
 - **2026-12-17** — 只出現一次的數字 · [🎧 mp3](2026-12-17/episode.mp3) · [講稿](2026-12-17/script.md)

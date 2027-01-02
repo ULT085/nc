@@ -4,6 +4,7 @@
 
 ## 集數
 
+- **2027-01-02** — Construct Binary Tree from Preorder and Inorder Traversal · [🎧 mp3](2027-01-02/episode.mp3) · [講稿](2027-01-02/script.md)
 - **2026-12-31** — Kth Smallest Integer in BST · [🎧 mp3](2026-12-31/episode.mp3) · [講稿](2026-12-31/script.md)
 - **2026-12-29** — Valid Binary Search Tree · [🎧 mp3](2026-12-29/episode.mp3) · [講稿](2026-12-29/script.md)
 - **2026-12-20** — 反轉位元 · [🎧 mp3](2026-12-20/episode.mp3) · [講稿](2026-12-20/script.md)

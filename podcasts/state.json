@@ -1,5 +1,5 @@
 {
-  "last_head": "a3cdd255d835b20fcf373f0b9bc6a7e7f26ce84b",
+  "last_head": "bc2760d979cb59eded694b3648708d6d9674ec31",
   "backlog": [],
   "episodes": [
     {
@@ -134,6 +134,12 @@
       "date": "2026-12-31",
       "problems": [
         "kth-smallest-integer-in-bst"
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "problems": [
+        "binary-tree-from-preorder-and-inorder-traversal"
       ]
     }
   ]
